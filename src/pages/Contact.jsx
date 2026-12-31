@@ -5,7 +5,6 @@ import './Contact.css'
 
 const contactDetails = {
   email: 'somayajishravya@gmail.com',
-  phone: '+91 8217566721',
   location: 'Bangalore, India',
 }
 
@@ -22,7 +21,7 @@ const socialLinks = [
   },
   {
     label: 'LEETCODE',
-    handle: 'shravya_yal',
+    handle: 'shravya_ya1',
     url: 'https://leetcode.com/u/shravya_ya1/',
   },
 ]
@@ -234,13 +233,7 @@ export default function Contact() {
             email
           />
 
-          <CopyCard
-            label="PHONE"
-            value={contactDetails.phone}
-            dark
-          />
-
-          <div className="contact-info-card contact-location-card">
+          <div className="contact-info-card contact-location-card dark">
             <span className="contact-card-top">
               <span className="contact-eyebrow">LOCATION</span>
             </span>

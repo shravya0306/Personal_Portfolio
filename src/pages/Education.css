@@ -620,3 +620,10 @@
     padding: 18px;
   }
 }
+
+/* Counting numbers sit inside a span, so they must not take the caption style */
+.education-stat strong span {
+  display: inline;
+  color: inherit;
+  font-size: inherit;
+}

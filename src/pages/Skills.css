@@ -323,3 +323,11 @@
     margin-top: 24px;
   }
 }
+.skills-total strong span {
+  color: inherit;
+  font-size: inherit;
+}
+
+.skills-column.light .skills-eyebrow {
+  color: var(--skill-muted);
+}

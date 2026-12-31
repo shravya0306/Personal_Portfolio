@@ -464,3 +464,7 @@
     gap: 12px;
   }
 }
+
+.achievements-page .achievement-back {
+  color: var(--ach-paper);
+}

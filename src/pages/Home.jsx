@@ -15,10 +15,9 @@ const SECTION_ROWS = [
 ]
 
 const MOCK_ROWS = [
-  { label: 'Login', tone: 'login', width: '100%' },
-  { label: 'Logout', tone: 'logout', width: '88%' },
-  { label: 'Login', tone: 'login', width: '100%' },
-  { label: 'Logout', tone: 'logout', width: '69%' },
+  { label: 'Matched', tone: 'login', width: '100%' },
+  { label: 'Flagged', tone: 'logout', width: '88%' },
+  { label: 'Matched', tone: 'login', width: '69%' },
 ]
 
 const SOCIALS = [
@@ -256,7 +255,7 @@ export default function Home() {
                     <i />
                     <i />
                     <i />
-                    <b>AUDIT LOG</b>
+                    <b>RECONIQ</b>
                   </span>
 
                   {MOCK_ROWS.map((row, index) => (
@@ -295,6 +294,14 @@ export default function Home() {
               data-anim="card"
               aria-label="Social links"
             >
+              <a
+                href="/Shravya_H_Somayaji_Resume.pdf"
+                download
+                data-anim="text"
+              >
+                Resume
+              </a>
+
               {SOCIALS.map((social) => (
                 <a
                   key={social.label}

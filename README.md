@@ -12,7 +12,7 @@ A personal developer portfolio showcasing my projects, technical skills, educati
 - **About:** Background, academic highlights, skills, and extracurricular activities.
 - **Education:** Academic journey and qualifications.
 - **Projects:** Selected software development and machine learning projects.
-- **Experience:** Internship and learning experiences.
+- **Experience:** Training, leadership and activities.
 - **Skills:** Programming languages, web technologies, databases, and ML/AI tools.
 - **Achievements:** Highlights and accomplishments.
 - **Contact:** Contact information and social profiles.
@@ -36,10 +36,10 @@ Prerequisites: Node.js and npm.
    git clone https://github.com/shravya0306/Personal_Portfolio.git
    ```
 
-2. Navigate to the application directory if needed:
+2. Go into the project folder:
 
    ```bash
-   cd Personal_Portfolio/portfolio
+   cd Personal_Portfolio
    ```
 
 3. Install dependencies:

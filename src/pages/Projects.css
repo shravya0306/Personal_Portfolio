@@ -162,6 +162,37 @@
   font-size: 12px;
 }
 
+.projects-stat strong span {
+  color: inherit;
+  font-size: inherit;
+}
+
+/* Resume download, below the featured card */
+.projects-resume {
+  grid-column: 3;
+  grid-row: 2;
+  padding: 30px 28px 24px;
+  background: var(--proj-dark);
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+.projects-page .projects-resume {
+  color: var(--proj-paper);
+}
+
+.projects-resume .projects-eyebrow {
+  color: #c6b99f;
+}
+
+.projects-resume-title {
+  font-family: 'Playfair Display', Georgia, serif;
+  font-size: clamp(24px, 2.2vw, 34px);
+  line-height: 1.1;
+}
+
 /* Dark featured ReconIQ card */
 .projects-featured {
   grid-column: 3;
@@ -203,7 +234,7 @@
 
 .projects-audit-head {
   display: grid;
-  grid-template-columns: 1fr 1.2fr 1fr;
+  grid-template-columns: 1fr 1fr;
   gap: 8px;
   margin-bottom: 14px;
   color: #b9ae99;
@@ -442,6 +473,12 @@
 
   .projects-item-01 {
     grid-column: 1;
+  }
+
+  .projects-resume {
+    grid-column: 1 / -1;
+    grid-row: auto;
+    min-height: 160px;
   }
 
   .projects-item-02 {

@@ -6,33 +6,38 @@ import './Projects.css'
 const projects = [
   {
     number: '01',
-    category: 'AI · ONGOING',
-    title: 'ReconIQ – Real-Time Financial Reconciliation System',
-    tags: ['Python', 'LangGraph', 'Scikit-learn', 'PostgreSQL', 'pgvector'],
+    category: 'TEAM OF 4 · ONGOING',
+    title: 'ReconIQ – Financial Reconciliation System',
+    tags: ['Java', 'Spring Boot', 'React', 'LangGraph', 'Docker'],
     description:
-      'An AI-driven system that matches and investigates transactions across bank statements, payment gateways and ledgers. A LangGraph agent finds probable root causes; Isolation Forest and DBSCAN flag anomalies.',
-    status: 'ONGOING',
-    link: '',
+      'Matches payment gateway and bank records, and uses an AI agent to investigate mismatches. My part: the tamper-evident audit service, the case review pages, access control and the first version of the agent workflow.',
+    links: [{ label: 'GITHUB', url: 'https://github.com/stuti027/Reconiq' }],
   },
   {
     number: '02',
     category: 'HACKATHON',
-    title: 'PricePilot – AI-Powered Price Comparison & Buying Assistant',
-    tags: ['React', 'Python', 'SQL', 'Machine Learning', 'Web Scraping'],
+    title: 'PricePilot – AI-Powered Price Comparison',
+    tags: ['React', 'TypeScript', 'FastAPI', 'Gemini API'],
     description:
-      'Compares product prices across e-commerce websites, uses machine learning on historical price data to spot seasonal trends and recurring drops, and recommends the best time to buy.',
-    status: '',
-    link: 'https://github.com/shravya0306/pricepilot',
+      'Compares prices across Indian online stores and estimates the final cost after offers. Gemini reads the coupons, bank offers and cashback, and Python rules calculate every discount.',
+    links: [
+      { label: 'LIVE DEMO', url: 'https://pricepilot-lime-theta.vercel.app' },
+      { label: 'GITHUB', url: 'https://github.com/shravya0306/pricepilot' },
+    ],
   },
   {
     number: '03',
     category: 'FULL-STACK',
-    title: 'Banking Audit Log Management System',
-    tags: ['Angular', 'Flask', 'Python', 'SQLite3'],
+    title: 'Velora Bank – Digital Banking System',
+    tags: ['Angular', 'TypeScript', 'Flask', 'SQLite'],
     description:
-      'A full-stack audit system with an Angular frontend and a Flask REST API backed by SQLite3. Its audit module records user activity, including login and logout events, for monitoring and accountability.',
-    status: '',
-    link: 'https://github.com/shravya0306/Digital_Banking_Management_System',
+      'A practice banking app with registration, login, money transfers and transaction history, plus an admin portal to view customers and transactions.',
+    links: [
+      {
+        label: 'GITHUB',
+        url: 'https://github.com/shravya0306/Digital_Banking_Management_System',
+      },
+    ],
   },
   {
     number: '04',
@@ -40,9 +45,13 @@ const projects = [
     title: 'Applied Machine Learning Projects',
     tags: ['Python', 'Scikit-learn', 'Pandas', 'Matplotlib', 'NLP'],
     description:
-      'A Logistic Regression fraud detection model on a highly imbalanced dataset, plus an SMS spam classifier (NLP and Naive Bayes), a house price regression model and a Titanic survival model with 85% accuracy.',
-    status: '',
-    link: 'https://github.com/shravya0306/Mini-Projects',
+      'An SMS spam classifier that caught 94% of spam with no false positives on 1,115 test messages, plus models for house prices (R² 0.82), Titanic survival (81% accuracy) and credit card fraud.',
+    links: [
+      {
+        label: 'GITHUB',
+        url: 'https://github.com/shravya0306/Mini-Projects/tree/main/Machine-Learning-Projects',
+      },
+    ],
   },
 ]
 
@@ -195,31 +204,6 @@ export default function Projects() {
         )
       })
 
-      // Count-up starts when each stat becomes visible.
-      gsap.utils.toArray('.projects-stat strong').forEach((element) => {
-        const count = element.querySelector('span')
-        if (!count) return
-
-        const targetText = count.textContent
-        const suffix = targetText.includes('%') ? '%' : ''
-        const target = Number.parseInt(targetText, 10)
-
-        if (!Number.isFinite(target)) return
-
-        const counter = { value: 0 }
-        count.textContent = `0${suffix}`
-
-        gsap.to(counter, {
-          value: target,
-          duration: 1.2,
-          delay: 0.35,
-          ease: 'power2.out',
-          onUpdate: () => {
-            count.textContent = `${Math.round(counter.value)}${suffix}`
-          },
-        })
-      })
-
       // Lift cards on hover.
       const cards = gsap.utils.toArray('.projects-item')
 
@@ -272,8 +256,8 @@ export default function Projects() {
 
             <p className="projects-description">
               AI-driven systems, full-stack apps and machine learning models,
-              from a LangGraph reconciliation agent to an Angular and Flask
-              audit system.
+              from a financial reconciliation system to a live price comparison
+              app.
             </p>
 
             <div className="projects-stats">
@@ -286,8 +270,8 @@ export default function Projects() {
                 <span>ongoing</span>
               </div>
               <div className="projects-stat">
-                <strong><CountUp target={85} suffix="%" /></strong>
-                <span>Titanic model accuracy</span>
+                <strong><CountUp target={94} suffix="%" /></strong>
+                <span>of spam caught by my classifier</span>
               </div>
             </div>
           </section>
@@ -308,8 +292,7 @@ export default function Projects() {
               <div className="projects-audit-head">
                 <span>BANK</span>
                 <span>GATEWAY</span>
-                <span>LEDGER</span>
-              </div>
+                </div>
 
               <div className="projects-audit-rows">
                 {auditRows.map((row, index) => (
@@ -356,27 +339,38 @@ export default function Projects() {
               </p>
 
               <div className="projects-item-footer">
-                {project.status ? (
-                  <>
-                    <span>{project.status}</span>
-                    <span className="projects-status-dot" />
-                  </>
-                ) : (
+                {project.links.map((link) => (
                   <a
                     className="projects-github"
-                    href={project.link}
+                    href={link.url}
                     target="_blank"
                     rel="noopener noreferrer"
+                    key={link.label}
                   >
-                    <span>VIEW ON GITHUB</span>
+                    <span>{link.label}</span>
                     <span className="projects-footer-arrow" aria-hidden="true">
                       ↗
                     </span>
                   </a>
-                )}
+                ))}
               </div>
             </article>
           ))}
+
+          <a
+            className="projects-card projects-resume"
+            href="/Shravya_H_Somayaji_Resume.pdf"
+            download
+          >
+            <span className="projects-eyebrow">
+              ONE
+              <br />
+              PAGE
+            </span>
+            <span className="projects-resume-title">
+              Download <em>resume</em>
+            </span>
+          </a>
         </div>
       </div>
     </main>

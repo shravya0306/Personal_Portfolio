@@ -5,17 +5,18 @@ import "./About.css";
 
 const skills = [
   "Python",
-  "C++",
+  "Java",
   "React",
-  "Flask",
-  "SQLite",
+  "Spring Boot",
+  "FastAPI",
+  "LangGraph",
   "Machine Learning",
   "Data Structures & Algorithms",
-  "LeetCode",
 ];
 
 const activities = [
-  { name: "Coding Club", role: "Mentor" },
+  { name: "Coders Club, RVITM", role: "President" },
+  { name: "AI tools workshop", role: "Host" },
   { name: "Carnatic music", role: "Junior Grade" },
   { name: "Basketball", role: "" },
   { name: "Debate & MUN", role: "" },
@@ -36,8 +37,8 @@ const timeline = [
     detail: "ML Trainee",
   },
   {
-    title: "Banking Audit Log System",
-    detail: "Angular · Flask · SQLite",
+    title: "ReconIQ",
+    detail: "Team project · Java · React · LangGraph",
   },
 ];
 

@@ -157,6 +157,10 @@
   transition: background 220ms ease, transform 220ms ease;
 }
 
+.contact-page .contact-email-pill {
+  color: var(--contact-ink);
+}
+
 .contact-email-pill:hover {
   background: #c9b99d;
   transform: translateY(-2px);
@@ -174,7 +178,7 @@
 
 .contact-info-grid {
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(2, minmax(0, 1fr));
   gap: 14px;
   margin-bottom: 14px;
 }

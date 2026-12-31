@@ -7,36 +7,68 @@ const skillGroups = [
   {
     number: '01',
     title: 'Languages',
-    skills: ['C++', 'Python', 'Java', 'JavaScript', 'SQL'],
+    skills: [
+      'Python',
+      'Java',
+      'JavaScript',
+      'TypeScript',
+      'SQL',
+      'C++',
+    ],
   },
   {
     number: '02',
-    title: 'ML & AI',
+    title: 'AI & ML',
     skills: [
+      'LangGraph',
+      'Google Gemini API',
       'Scikit-learn',
       'Pandas',
       'NumPy',
       'Matplotlib',
       'NLP',
-      'LangGraph (LLM Agent Workflows)',
     ],
   },
   {
     number: '03',
     title: 'Web & Backend',
-    skills: ['Flask', 'REST APIs', 'Angular', 'React'],
+    skills: [
+      'Spring Boot',
+      'FastAPI',
+      'Flask',
+      'React',
+      'Angular',
+      'REST APIs',
+    ],
   },
   {
     number: '04',
     title: 'Databases & Tools',
-    skills: ['pgvector', 'MySQL', 'SQLite', 'Git'],
+    skills: [
+      'PostgreSQL',
+      'MySQL',
+      'SQLite',
+      'Docker',
+      'Keycloak',
+      'Git',
+      'pytest',
+    ],
   },
   {
     number: '05',
     title: 'Fundamentals',
-    skills: ['Data Structures & Algorithms', 'OOP', 'DBMS'],
+    skills: [
+      'Data Structures & Algorithms',
+      'OOP',
+      'DBMS',
+    ],
   },
 ]
+
+const totalSkills = skillGroups.reduce(
+  (total, group) => total + group.skills.length,
+  0,
+)
 
 function CountUp({ target }) {
   const numberRef = useRef(null)
@@ -146,7 +178,7 @@ export default function Skills() {
           </p>
 
           <div className="skills-total">
-            <strong><CountUp target={22} /></strong>
+            <strong><CountUp target={totalSkills} /></strong>
             <span>skills, 5 areas</span>
           </div>
         </section>

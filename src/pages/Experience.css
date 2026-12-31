@@ -128,9 +128,8 @@
 }
 
 .experience-row {
-  flex: 1;
-  min-height: 0;
-  padding: 36px 0;
+  flex: 1 0 auto;
+  padding: 28px 0;
   display: grid;
   grid-template-columns: 42px minmax(0, 1fr) auto;
   gap: 20px;
@@ -303,6 +302,7 @@
 
   .experience-row-content {
     grid-column: 2;
+    grid-row: 2;
   }
 
   .experience-row-content h2 {
@@ -434,4 +434,9 @@
     min-width: 0;
     padding: 18px;
   }
+}
+
+.experience-side-stat strong span {
+  color: inherit;
+  font-size: inherit;
 }

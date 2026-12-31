@@ -142,8 +142,8 @@ export default function Education() {
                 <span>CGPA at RVITM</span>
               </div>
               <div className="education-stat">
-                <strong><CountUp target={7.83} decimals={2} /></strong>
-                <span>CGPA at IIT Madras</span>
+                <strong><CountUp target={100} /></strong>
+                <span>out of 100 in Mathematics</span>
               </div>
               <div className="education-stat">
                 <strong><CountUp target={95} suffix="%" /></strong>
@@ -208,12 +208,8 @@ export default function Education() {
 
             <div className="education-details">
               <div>
-                <span>CGPA</span>
-                <strong>7.83/10</strong>
-              </div>
-              <div>
                 <span>Enrolled</span>
-                <strong>Aug 2025</strong>
+                <strong>Aug 2024</strong>
               </div>
               <div>
                 <span>Level</span>

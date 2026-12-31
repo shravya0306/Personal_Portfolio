@@ -100,8 +100,8 @@
   display: flex;
   flex-direction: column;
   justify-content: space-between;
-  gap: 24px;
-  padding: clamp(22px, 2.5vw, 36px);
+  gap: 12px;
+  padding: clamp(18px, 1.9vw, 32px);
 }
 
 .bio-mark {
@@ -119,8 +119,8 @@
 .bio p {
   display: block;
   margin: 0;
-  font-size: clamp(0.88rem, 1.18vw, 1.0625rem);
-  line-height: 1.6;
+  font-size: clamp(0.84rem, 1.08vw, 1.0625rem);
+  line-height: 1.5;
   color: #2a2823;
 }
 
@@ -229,15 +229,16 @@
   font-style: italic;
 }
 
-/* Mock "Audit Log" preview */
+/* Mock ReconIQ preview */
 .mock {
   flex: 1 1 0;
   min-height: 90px;
   min-width: 0;
   display: flex;
   flex-direction: column;
-  gap: 12px;
-  padding: 18px;
+  justify-content: center;
+  gap: 8px;
+  padding: 10px 18px;
   border-radius: 12px;
   background: #2e2d2a;
   overflow: hidden;
@@ -268,6 +269,7 @@
 
 .mock-row {
   display: flex;
+  flex-shrink: 0;
   align-items: center;
   gap: 12px;
 }
@@ -463,4 +465,9 @@
     width: 100%;
     max-width: 100%;
   }
+}
+
+/* The shared animated-text style would otherwise turn this into an inline block */
+.proj-link .mock {
+  display: flex;
 }
