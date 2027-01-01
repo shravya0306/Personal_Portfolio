@@ -17,9 +17,9 @@ const projects = [
     number: '02',
     category: 'HACKATHON',
     title: 'PricePilot – AI-Powered Price Comparison',
-    tags: ['React', 'TypeScript', 'FastAPI', 'Gemini API'],
+    tags: ['React', 'TypeScript', 'Three.js', 'FastAPI', 'Gemini API'],
     description:
-      'Compares prices across Indian online stores and estimates the final cost after offers. Gemini reads the coupons, bank offers and cashback, and Python rules calculate every discount.',
+      'Compares live electronics prices across 5 Indian stores, with price history and price-drop alerts. Gemini reads unfamiliar offers, and Python rules calculate every discount.',
     links: [
       { label: 'LIVE DEMO', url: 'https://pricepilot-lime-theta.vercel.app' },
       { label: 'GITHUB', url: 'https://github.com/shravya0306/pricepilot' },
